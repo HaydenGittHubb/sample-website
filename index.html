@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hayden Woytowicz | Finance and Audit</title>
+  <meta name="description" content="Hayden Woytowicz, Finance Co-op student at the Telfer School of Management with experience in audit, financial compliance and internal controls." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --ink: #14213d;
+      --ink-soft: #3d4a66;
+      --paper: #f7f4ee;
+      --card: #ffffff;
+      --accent: #b8860b;
+      --accent-soft: #f3e7c9;
+      --line: #e2ddd2;
+      --radius: 14px;
+      --max: 1080px;
+    }
+
+    [data-theme="dark"] {
+      --ink: #eef1f7;
+      --ink-soft: #b4bdd0;
+      --paper: #0f1626;
+      --card: #172035;
+      --accent: #e0b552;
+      --accent-soft: #2a2a22;
+      --line: #263049;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: "Inter", system-ui, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.6;
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+
+    h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 600; line-height: 1.15; }
+
+    a { color: inherit; }
+
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+    /* ---------- Header ---------- */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: color-mix(in srgb, var(--paper) 88%, transparent);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+    }
+
+    .logo {
+      font-family: "Fraunces", serif;
+      font-size: 1.35rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .logo span { color: var(--accent); }
+
+    .nav-links { display: flex; gap: 28px; list-style: none; align-items: center; }
+
+    .nav-links a {
+      text-decoration: none;
+      font-size: 0.95rem;
+      color: var(--ink-soft);
+      padding: 4px 0;
+      border-bottom: 2px solid transparent;
+      transition: color 0.2s, border-color 0.2s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active { color: var(--ink); border-color: var(--accent); }
+
+    .icon-btn {
+      background: none;
+      border: 1px solid var(--line);
+      color: var(--ink);
+      border-radius: 999px;
+      width: 38px;
+      height: 38px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+
+    .menu-btn { display: none; }
+
+    /* ---------- Hero ---------- */
+    .hero { padding: 110px 0 90px; }
+
+    .eyebrow {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); max-width: 14ch; }
+
+    .hero h1 em { color: var(--accent); font-style: italic; }
+
+    .hero p {
+      font-size: 1.15rem;
+      color: var(--ink-soft);
+      max-width: 58ch;
+      margin: 22px 0 34px;
+    }
+
+    .btn-row { display: flex; gap: 14px; flex-wrap: wrap; }
+
+    .btn {
+      display: inline-block;
+      padding: 13px 24px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,0,0,0.12); }
+
+    .btn-primary { background: var(--ink); color: var(--paper); }
+
+    .btn-ghost { border: 1px solid var(--ink); }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 70px;
+    }
+
+    .stat {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+
+    .stat strong {
+      display: block;
+      font-family: "Fraunces", serif;
+      font-size: 2rem;
+      color: var(--accent);
+    }
+
+    .stat span { color: var(--ink-soft); font-size: 0.92rem; }
+
+    /* ---------- Sections ---------- */
+    section { padding: 90px 0; }
+
+    section + section { border-top: 1px solid var(--line); }
+
+    .section-head { margin-bottom: 44px; }
+
+    .section-head h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); }
+
+    .section-head p { color: var(--ink-soft); margin-top: 10px; max-width: 60ch; }
+
+    /* Timeline */
+    .timeline { display: grid; gap: 20px; }
+
+    .job {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 26px 28px;
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: 24px;
+    }
+
+    .job .when { color: var(--accent); font-weight: 600; font-size: 0.9rem; }
+
+    .job .org { color: var(--ink-soft); font-size: 0.9rem; margin-top: 4px; }
+
+    .job h3 { font-size: 1.3rem; margin-bottom: 8px; }
+
+    .job ul { padding-left: 18px; color: var(--ink-soft); }
+
+    .job li + li { margin-top: 4px; }
+
+    /* Skills */
+    .filters { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 28px; }
+
+    .chip {
+      border: 1px solid var(--line);
+      background: var(--card);
+      color: var(--ink);
+      padding: 8px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+      font: inherit;
+      font-size: 0.9rem;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .chip.on { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .skill {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 20px;
+      transition: opacity 0.25s, transform 0.25s;
+    }
+
+    .skill.hide { display: none; }
+
+    .skill h3 { font-family: "Inter", sans-serif; font-size: 1rem; margin-bottom: 6px; }
+
+    .skill p { color: var(--ink-soft); font-size: 0.9rem; }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    /* Education */
+    .edu {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 24px;
+    }
+
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 30px;
+    }
+
+    .panel h3 { font-size: 1.4rem; margin-bottom: 8px; }
+
+    .panel p { color: var(--ink-soft); }
+
+    .panel ul { list-style: none; display: grid; gap: 10px; margin-top: 6px; }
+
+    .panel li { display: flex; gap: 10px; color: var(--ink-soft); }
+
+    .panel li::before { content: "◆"; color: var(--accent); font-size: 0.7rem; margin-top: 6px; }
+
+    /* Contact */
+    .contact {
+      background: var(--ink);
+      color: var(--paper);
+      border-radius: 22px;
+      padding: 60px 48px;
+      text-align: center;
+    }
+
+    .contact h2 { font-size: clamp(1.9rem, 4vw, 2.8rem); }
+
+    .contact p { opacity: 0.8; max-width: 52ch; margin: 14px auto 30px; }
+
+    .contact .btn-primary { background: var(--accent); color: #14213d; }
+
+    footer { padding: 34px 0 50px; color: var(--ink-soft); font-size: 0.88rem; text-align: center; }
+
+    /* Reveal on scroll */
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
+
+    .reveal.in { opacity: 1; transform: none; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      html { scroll-behavior: auto; }
+    }
+
+    /* ---------- Mobile ---------- */
+    @media (max-width: 760px) {
+      .menu-btn { display: inline-block; }
+
+      .nav-links {
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        gap: 0;
+        background: var(--paper);
+        border-bottom: 1px solid var(--line);
+        display: none;
+      }
+
+      .nav-links.open { display: flex; }
+
+      .nav-links li { width: 100%; text-align: center; }
+
+      .nav-links a { display: block; padding: 14px; border: none; }
+
+      .stats { grid-template-columns: 1fr; }
+
+      .job { grid-template-columns: 1fr; gap: 10px; }
+
+      .edu { grid-template-columns: 1fr; }
+
+      .contact { padding: 44px 24px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav class="wrap nav">
+      <a href="#top" class="logo">Hayden<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div>
+        <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode">☾</button>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <div class="wrap hero">
+      <span class="eyebrow">Finance · Audit · Ottawa</span>
+      <h1>Turning numbers into <em>clear decisions</em>.</h1>
+      <p>I'm Hayden Woytowicz, a Finance Co-op student at the University of Ottawa's Telfer School of Management. I've spent my co-op terms in audit and financial compliance, reconciling expenditures, testing controls and writing up findings that people can act on.</p>
+      <div class="btn-row">
+        <a href="#experience" class="btn btn-primary">See my experience</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+
+      <div class="stats">
+        <div class="stat reveal"><strong data-count="3">0</strong><span>Professional roles in audit and client success</span></div>
+        <div class="stat reveal"><strong data-count="2">0</strong><span>Languages, fully bilingual in English and French</span></div>
+        <div class="stat reveal"><strong>Dec 2026</strong><span>Expected graduation, Honours BCom</span></div>
+      </div>
+    </div>
+
+    <!-- Experience -->
+    <section id="experience">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Experience</h2>
+          <p>Hands-on work across public sector audit, utility internal audit and a fast-moving tech startup.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="job reveal">
+            <div>
+              <div class="when">Co-op and part-time</div>
+              <div class="org">Global Affairs Canada</div>
+            </div>
+            <div>
+              <h3>Junior Auditor, Financial Compliance Unit</h3>
+              <ul>
+                <li>Reconciled partner organizations' reported expenditures against financial statements and budgets.</li>
+                <li>Assessed partners' liquidity, working capital and overall financial stability.</li>
+                <li>Drafted briefing notes summarizing audit findings for decision-makers.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="job reveal">
+            <div>
+              <div class="when">Summer 2026</div>
+              <div class="org">Hydro Ottawa</div>
+            </div>
+            <div>
+              <h3>Co-op Intern, Internal Audit</h3>
+              <ul>
+                <li>Supported internal audit reviews across business processes.</li>
+                <li>Performed control testing and documented results in working papers.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="job reveal">
+            <div>
+              <div class="when">Earlier</div>
+              <div class="org">RVezy</div>
+            </div>
+            <div>
+              <h3>Customer Success Expert</h3>
+              <ul>
+                <li>Supported customers on an RV rental marketplace, resolving booking and payment issues.</li>
+                <li>Built communication skills that carry into how I present audit findings today.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Skills and tools</h2>
+          <p>Filter by category to see what I bring to a finance or audit team.</p>
+        </div>
+
+        <div class="filters reveal" role="group" aria-label="Filter skills">
+          <button class="chip on" data-filter="all">All</button>
+          <button class="chip" data-filter="tools">Tools</button>
+          <button class="chip" data-filter="audit">Audit</button>
+          <button class="chip" data-filter="finance">Finance</button>
+        </div>
+
+        <div class="skills">
+          <div class="skill reveal" data-cat="tools"><span class="tag">Tools</span><h3>Excel</h3><p>Reconciliations, financial models and audit workpapers.</p></div>
+          <div class="skill reveal" data-cat="tools"><span class="tag">Tools</span><h3>Power BI</h3><p>Dashboards that turn raw data into clear reporting.</p></div>
+          <div class="skill reveal" data-cat="tools"><span class="tag">Tools</span><h3>SAP</h3><p>Navigating ERP data for testing and analysis.</p></div>
+          <div class="skill reveal" data-cat="tools"><span class="tag">Tools</span><h3>Python and Bloomberg</h3><p>Growing skill set for data work and market research.</p></div>
+          <div class="skill reveal" data-cat="audit"><span class="tag">Audit</span><h3>Control testing</h3><p>Testing design and operating effectiveness of controls.</p></div>
+          <div class="skill reveal" data-cat="audit"><span class="tag">Audit</span><h3>Reconciliation</h3><p>Matching reported spending to statements and budgets.</p></div>
+          <div class="skill reveal" data-cat="audit"><span class="tag">Audit</span><h3>Briefing notes</h3><p>Concise written findings for senior readers.</p></div>
+          <div class="skill reveal" data-cat="finance"><span class="tag">Finance</span><h3>Financial analysis</h3><p>Liquidity, working capital and stability assessments.</p></div>
+          <div class="skill reveal" data-cat="finance"><span class="tag">Finance</span><h3>Valuation</h3><p>Equity research and company valuation coursework.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Education</h2>
+        </div>
+
+        <div class="edu">
+          <div class="panel reveal">
+            <span class="tag">University of Ottawa</span>
+            <h3>Honours Bachelor of Commerce, Finance Co-op</h3>
+            <p>Telfer School of Management. Expected graduation December 2026. Coursework spans corporate finance, valuation, investments and international business strategy.</p>
+          </div>
+          <div class="panel reveal">
+            <span class="tag">Also worth knowing</span>
+            <ul>
+              <li>Bilingual in English and French</li>
+              <li>Based in Ottawa, Ontario</li>
+              <li>Interested in capital markets and the CFA path</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="wrap">
+        <div class="contact reveal">
+          <h2>Let's talk</h2>
+          <p>I'm open to full-time roles in finance, audit and capital markets starting in early 2027. I'd be glad to connect.</p>
+          <div class="btn-row" style="justify-content:center">
+            <a href="https://github.com/HaydenGittHubb" class="btn btn-primary" target="_blank" rel="noopener">View my GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Hayden Woytowicz. Built with plain HTML, CSS and JavaScript.
+  </footer>
+
+  <script>
+    // Footer year
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Mobile menu
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+    menuBtn.addEventListener("click", () => {
+      const open = navLinks.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", open);
+      menuBtn.textContent = open ? "✕" : "☰";
+    });
+    navLinks.querySelectorAll("a").forEach(a =>
+      a.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuBtn.textContent = "☰";
+        menuBtn.setAttribute("aria-expanded", false);
+      })
+    );
+
+    // Dark mode (remembered when storage is available)
+    const themeBtn = document.getElementById("themeBtn");
+    const applyTheme = t => {
+      document.documentElement.setAttribute("data-theme", t);
+      themeBtn.textContent = t === "dark" ? "☀" : "☾";
+    };
+    let saved = null;
+    try { saved = localStorage.getItem("theme"); } catch (e) {}
+    applyTheme(saved || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
+    themeBtn.addEventListener("click", () => {
+      const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      applyTheme(next);
+      try { localStorage.setItem("theme", next); } catch (e) {}
+    });
+
+    // Reveal on scroll + counters
+    const countUp = el => {
+      const target = +el.dataset.count;
+      let n = 0;
+      const step = () => {
+        n++;
+        el.textContent = n;
+        if (n < target) setTimeout(step, 250);
+      };
+      step();
+    };
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("in");
+        const counter = entry.target.querySelector("[data-count]");
+        if (counter) countUp(counter);
+        io.unobserve(entry.target);
+      });
+    }, { threshold: 0.15 });
+    document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+
+    // Active nav link
+    const sections = document.querySelectorAll("section[id]");
+    const navObs = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navLinks.querySelectorAll("a").forEach(a =>
+            a.classList.toggle("active", a.getAttribute("href") === "#" + entry.target.id)
+          );
+        }
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    sections.forEach(s => navObs.observe(s));
+
+    // Skill filters
+    document.querySelectorAll(".chip").forEach(chip => {
+      chip.addEventListener("click", () => {
+        document.querySelectorAll(".chip").forEach(c => c.classList.remove("on"));
+        chip.classList.add("on");
+        const f = chip.dataset.filter;
+        document.querySelectorAll(".skill").forEach(s => {
+          s.classList.toggle("hide", f !== "all" && s.dataset.cat !== f);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
