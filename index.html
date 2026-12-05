@@ -3,582 +3,316 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hayden Woytowicz | Finance and Audit</title>
-  <meta name="description" content="Hayden Woytowicz, Finance Co-op student at the Telfer School of Management with experience in audit, financial compliance and internal controls." />
+  <title>Hayden Woytowicz · Finance &amp; Audit</title>
+  <meta name="description" content="Hayden Woytowicz is a bilingual finance and audit professional in Ottawa with experience in financial compliance, internal audit and risk assessment at Global Affairs Canada and Hydro Ottawa." />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#FAF9F6" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)" />
+  <meta property="og:title" content="Hayden Woytowicz · Finance &amp; Audit" />
+  <meta property="og:description" content="Bilingual finance and audit professional in Ottawa." />
+  <meta property="og:image" content="assets/hayden.jpg" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E3A5F'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='34' fill='white'%3EHW%3C/text%3E%3C/svg%3E" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-
-  <style>
-    :root {
-      --ink: #14213d;
-      --ink-soft: #3d4a66;
-      --paper: #f7f4ee;
-      --card: #ffffff;
-      --accent: #b8860b;
-      --accent-soft: #f3e7c9;
-      --line: #e2ddd2;
-      --radius: 14px;
-      --max: 1080px;
-    }
-
-    [data-theme="dark"] {
-      --ink: #eef1f7;
-      --ink-soft: #b4bdd0;
-      --paper: #0f1626;
-      --card: #172035;
-      --accent: #e0b552;
-      --accent-soft: #2a2a22;
-      --line: #263049;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      font-family: "Inter", system-ui, sans-serif;
-      background: var(--paper);
-      color: var(--ink);
-      line-height: 1.6;
-      transition: background 0.3s ease, color 0.3s ease;
-    }
-
-    h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 600; line-height: 1.15; }
-
-    a { color: inherit; }
-
-    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
-
-    /* ---------- Header ---------- */
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: color-mix(in srgb, var(--paper) 88%, transparent);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--line);
-    }
-
-    .nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 68px;
-    }
-
-    .logo {
-      font-family: "Fraunces", serif;
-      font-size: 1.35rem;
-      font-weight: 600;
-      text-decoration: none;
-    }
-
-    .logo span { color: var(--accent); }
-
-    .nav-links { display: flex; gap: 28px; list-style: none; align-items: center; }
-
-    .nav-links a {
-      text-decoration: none;
-      font-size: 0.95rem;
-      color: var(--ink-soft);
-      padding: 4px 0;
-      border-bottom: 2px solid transparent;
-      transition: color 0.2s, border-color 0.2s;
-    }
-
-    .nav-links a:hover,
-    .nav-links a.active { color: var(--ink); border-color: var(--accent); }
-
-    .icon-btn {
-      background: none;
-      border: 1px solid var(--line);
-      color: var(--ink);
-      border-radius: 999px;
-      width: 38px;
-      height: 38px;
-      cursor: pointer;
-      font-size: 1rem;
-    }
-
-    .menu-btn { display: none; }
-
-    /* ---------- Hero ---------- */
-    .hero { padding: 110px 0 90px; }
-
-    .eyebrow {
-      display: inline-block;
-      background: var(--accent-soft);
-      color: var(--accent);
-      font-weight: 600;
-      font-size: 0.8rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      padding: 6px 12px;
-      border-radius: 999px;
-      margin-bottom: 22px;
-    }
-
-    .hero h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); max-width: 14ch; }
-
-    .hero h1 em { color: var(--accent); font-style: italic; }
-
-    .hero p {
-      font-size: 1.15rem;
-      color: var(--ink-soft);
-      max-width: 58ch;
-      margin: 22px 0 34px;
-    }
-
-    .btn-row { display: flex; gap: 14px; flex-wrap: wrap; }
-
-    .btn {
-      display: inline-block;
-      padding: 13px 24px;
-      border-radius: 999px;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.95rem;
-      transition: transform 0.2s, box-shadow 0.2s;
-    }
-
-    .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,0,0,0.12); }
-
-    .btn-primary { background: var(--ink); color: var(--paper); }
-
-    .btn-ghost { border: 1px solid var(--ink); }
-
-    .stats {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-      margin-top: 70px;
-    }
-
-    .stat {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 22px;
-    }
-
-    .stat strong {
-      display: block;
-      font-family: "Fraunces", serif;
-      font-size: 2rem;
-      color: var(--accent);
-    }
-
-    .stat span { color: var(--ink-soft); font-size: 0.92rem; }
-
-    /* ---------- Sections ---------- */
-    section { padding: 90px 0; }
-
-    section + section { border-top: 1px solid var(--line); }
-
-    .section-head { margin-bottom: 44px; }
-
-    .section-head h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); }
-
-    .section-head p { color: var(--ink-soft); margin-top: 10px; max-width: 60ch; }
-
-    /* Timeline */
-    .timeline { display: grid; gap: 20px; }
-
-    .job {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 26px 28px;
-      display: grid;
-      grid-template-columns: 200px 1fr;
-      gap: 24px;
-    }
-
-    .job .when { color: var(--accent); font-weight: 600; font-size: 0.9rem; }
-
-    .job .org { color: var(--ink-soft); font-size: 0.9rem; margin-top: 4px; }
-
-    .job h3 { font-size: 1.3rem; margin-bottom: 8px; }
-
-    .job ul { padding-left: 18px; color: var(--ink-soft); }
-
-    .job li + li { margin-top: 4px; }
-
-    /* Skills */
-    .filters { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 28px; }
-
-    .chip {
-      border: 1px solid var(--line);
-      background: var(--card);
-      color: var(--ink);
-      padding: 8px 16px;
-      border-radius: 999px;
-      cursor: pointer;
-      font: inherit;
-      font-size: 0.9rem;
-      transition: background 0.2s, color 0.2s;
-    }
-
-    .chip.on { background: var(--ink); color: var(--paper); border-color: var(--ink); }
-
-    .skills {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-      gap: 16px;
-    }
-
-    .skill {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 20px;
-      transition: opacity 0.25s, transform 0.25s;
-    }
-
-    .skill.hide { display: none; }
-
-    .skill h3 { font-family: "Inter", sans-serif; font-size: 1rem; margin-bottom: 6px; }
-
-    .skill p { color: var(--ink-soft); font-size: 0.9rem; }
-
-    .tag {
-      display: inline-block;
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--accent);
-      font-weight: 600;
-      margin-bottom: 8px;
-    }
-
-    /* Education */
-    .edu {
-      display: grid;
-      grid-template-columns: 1.3fr 1fr;
-      gap: 24px;
-    }
-
-    .panel {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 30px;
-    }
-
-    .panel h3 { font-size: 1.4rem; margin-bottom: 8px; }
-
-    .panel p { color: var(--ink-soft); }
-
-    .panel ul { list-style: none; display: grid; gap: 10px; margin-top: 6px; }
-
-    .panel li { display: flex; gap: 10px; color: var(--ink-soft); }
-
-    .panel li::before { content: "◆"; color: var(--accent); font-size: 0.7rem; margin-top: 6px; }
-
-    /* Contact */
-    .contact {
-      background: var(--ink);
-      color: var(--paper);
-      border-radius: 22px;
-      padding: 60px 48px;
-      text-align: center;
-    }
-
-    .contact h2 { font-size: clamp(1.9rem, 4vw, 2.8rem); }
-
-    .contact p { opacity: 0.8; max-width: 52ch; margin: 14px auto 30px; }
-
-    .contact .btn-primary { background: var(--accent); color: #14213d; }
-
-    footer { padding: 34px 0 50px; color: var(--ink-soft); font-size: 0.88rem; text-align: center; }
-
-    /* Reveal on scroll */
-    .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
-
-    .reveal.in { opacity: 1; transform: none; }
-
-    @media (prefers-reduced-motion: reduce) {
-      .reveal { opacity: 1; transform: none; transition: none; }
-      html { scroll-behavior: auto; }
-    }
-
-    /* ---------- Mobile ---------- */
-    @media (max-width: 760px) {
-      .menu-btn { display: inline-block; }
-
-      .nav-links {
-        position: absolute;
-        top: 68px;
-        left: 0;
-        right: 0;
-        flex-direction: column;
-        gap: 0;
-        background: var(--paper);
-        border-bottom: 1px solid var(--line);
-        display: none;
-      }
-
-      .nav-links.open { display: flex; }
-
-      .nav-links li { width: 100%; text-align: center; }
-
-      .nav-links a { display: block; padding: 14px; border: none; }
-
-      .stats { grid-template-columns: 1fr; }
-
-      .job { grid-template-columns: 1fr; gap: 10px; }
-
-      .edu { grid-template-columns: 1fr; }
-
-      .contact { padding: 44px 24px; }
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <header>
-    <nav class="wrap nav">
-      <a href="#top" class="logo">Hayden<span>.</span></a>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <div>
-        <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode">☾</button>
-        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+  <header class="site-header" id="top">
+    <nav class="container nav" aria-label="Main">
+      <a class="brand" href="#top">Hayden Woytowicz</a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+        <span class="visually-hidden">Open menu</span>
+        <span class="menu-toggle__bar" aria-hidden="true"></span>
+        <span class="menu-toggle__bar" aria-hidden="true"></span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a class="link-quiet" href="assets/Hayden_Woytowicz_Resume.pdf" download>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+            Resume
+          </a>
+          <a class="btn btn--outline btn--sm" href="#contact">Contact</a>
+        </div>
       </div>
     </nav>
   </header>
 
-  <main id="top">
+  <main id="main">
     <!-- Hero -->
-    <div class="wrap hero">
-      <span class="eyebrow">Finance · Audit · Ottawa</span>
-      <h1>Turning numbers into <em>clear decisions</em>.</h1>
-      <p>I'm Hayden Woytowicz, a Finance Co-op student at the University of Ottawa's Telfer School of Management. I've spent my co-op terms in audit and financial compliance, reconciling expenditures, testing controls and writing up findings that people can act on.</p>
-      <div class="btn-row">
-        <a href="#experience" class="btn btn-primary">See my experience</a>
-        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <p class="eyebrow">Ottawa, ON • Bilingual (EN / FR)</p>
+        <h1 class="hero__title" id="hero-title">Hayden Woytowicz</h1>
+        <p class="hero__role">Finance &amp; Audit Professional</p>
+        <p class="hero__intro">Honours Bachelor of Commerce (Finance) graduate from the University of Ottawa's Telfer School of Management with hands-on experience in financial compliance, internal audit, and risk assessment across public and utility sectors. Focused on analytical rigor, financial modeling, and clear executive communication.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="#experience">View Experience</a>
+          <a class="btn btn--outline" href="#contact">Get in Touch</a>
+        </div>
       </div>
+      <figure class="hero__photo">
+        <img src="assets/hayden.jpg" width="400" height="400" alt="Portrait of Hayden Woytowicz" />
+      </figure>
+    </section>
 
-      <div class="stats">
-        <div class="stat reveal"><strong data-count="3">0</strong><span>Professional roles in audit and client success</span></div>
-        <div class="stat reveal"><strong data-count="2">0</strong><span>Languages, fully bilingual in English and French</span></div>
-        <div class="stat reveal"><strong>Dec 2026</strong><span>Expected graduation, Honours BCom</span></div>
+    <!-- Snapshot -->
+    <section class="container snapshot" aria-label="At a glance">
+      <ul class="metrics">
+        <li class="metric reveal">
+          <span class="metric__value">2+ Years</span>
+          <span class="metric__label">Finance, Audit &amp; Risk Experience</span>
+        </li>
+        <li class="metric reveal">
+          <span class="metric__value">$1M+</span>
+          <span class="metric__label">Required Audit Adjustments Documented</span>
+        </li>
+        <li class="metric reveal">
+          <span class="metric__value">8.1 / 10</span>
+          <span class="metric__label">Cumulative GPA (Dean's Honour List)</span>
+        </li>
+        <li class="metric reveal">
+          <span class="metric__value">Secret</span>
+          <span class="metric__label">Government of Canada Security Clearance</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- About -->
+    <section class="section container" id="about" aria-labelledby="about-title">
+      <div class="split">
+        <div class="section-head reveal">
+          <p class="eyebrow eyebrow--plain">About</p>
+          <h2 id="about-title">Where finance meets accountability</h2>
+        </div>
+        <div class="prose reveal">
+          <p>Most of my work so far has been about making sure money is spent the way it was promised. At Global Affairs Canada I verify that partner organizations in developing countries follow the financial terms of their funding agreements, working in English and in French. At Hydro Ottawa I tested payroll controls with the Internal Audit &amp; Risk team.</p>
+          <p>Next, I'm joining Export Development Canada's International Financing Guarantees team, supporting the credit and reporting work behind Canadian exporters. I'm building toward a career in financial analysis, with the audit habits I've picked up along the way.</p>
+          <ul class="facts">
+            <li><span>Education</span>Honours BCom, Finance (Co-op), Telfer School of Management</li>
+            <li><span>Graduating</span>December 2026</li>
+            <li><span>Honours</span>Dean's Honour List every term since Fall 2024</li>
+            <li><span>Languages</span>English and French, fluent</li>
+          </ul>
+        </div>
       </div>
-    </div>
+    </section>
 
     <!-- Experience -->
-    <section id="experience">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <h2>Experience</h2>
-          <p>Hands-on work across public sector audit, utility internal audit and a fast-moving tech startup.</p>
-        </div>
+    <section class="section container" id="experience" aria-labelledby="experience-title">
+      <div class="section-head reveal">
+        <p class="eyebrow eyebrow--plain">Experience</p>
+        <h2 id="experience-title">Audit, risk and the work in between</h2>
+      </div>
 
-        <div class="timeline">
-          <article class="job reveal">
-            <div>
-              <div class="when">Co-op and part-time</div>
-              <div class="org">Global Affairs Canada</div>
+      <ol class="roles">
+        <li class="role reveal">
+          <div class="role__meta">
+            <div class="logo-tile"><img src="assets/logo-edc.png" alt="Export Development Canada" loading="lazy" /></div>
+            <div class="role__when">
+            <p class="role__dates"><span class="badge">Incoming</span> Winter 2027</p>
+            <p class="role__place">Ottawa, ON</p>
             </div>
-            <div>
-              <h3>Junior Auditor, Financial Compliance Unit</h3>
+          </div>
+          <div class="role__body">
+            <h3>Student, International Financing Guarantees</h3>
+            <p class="role__org">Export Development Canada</p>
+            <ul>
+              <li>Will support reporting, data processing and credit underwriting for the international financing programs Canadian exporters rely on.</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="role reveal">
+          <div class="role__meta">
+            <div class="logo-tile logo-tile--fill"><img src="assets/logo-gac.png" alt="Global Affairs Canada" loading="lazy" /></div>
+            <div class="role__when">
+            <p class="role__dates">Sept 2026 – Present <span class="role__term">Part-time</span></p>
+            <p class="role__dates">Sept 2025 – Apr 2026 <span class="role__term">Co-op</span></p>
+            <p class="role__place">Ottawa, ON</p>
+            </div>
+          </div>
+          <div class="role__body">
+            <h3>Junior Auditor, Financial Compliance Unit</h3>
+            <p class="role__org">Global Affairs Canada</p>
+            <ul>
+              <li>Monitor grants and contributions compliance across an 80+ audit mandate portfolio covering 400+ partner organizations.</li>
+              <li>Reconcile 40+ audit files per term in SAP and review audit reports from six external accounting firms.</li>
+              <li>Documented over $1M in required financial adjustments and drafted bilingual briefing notes (English &amp; French).</li>
+              <li>Wrote step-by-step guides to the unit's SAP and audit procedures, now used to onboard new staff.</li>
+            </ul>
+
+            <div class="subrole">
+              <h3>Financial Agent, Financial Risk Assessment Unit</h3>
+              <p class="role__org">Global Affairs Canada · Jan 2025 – Apr 2025 (Co-op)</p>
               <ul>
-                <li>Reconciled partner organizations' reported expenditures against financial statements and budgets.</li>
-                <li>Assessed partners' liquidity, working capital and overall financial stability.</li>
-                <li>Drafted briefing notes summarizing audit findings for decision-makers.</li>
+                <li>Assessed the liquidity, working capital and financial stability of about 40 partner organizations on multimillion-dollar funding agreements.</li>
+                <li>Compiled results in Power BI and Power Apps for the Fiduciary Risk Evaluation Tool and migrated 150+ partner records into a new risk workflow.</li>
               </ul>
             </div>
-          </article>
+          </div>
+        </li>
 
-          <article class="job reveal">
-            <div>
-              <div class="when">Summer 2026</div>
-              <div class="org">Hydro Ottawa</div>
+        <li class="role reveal">
+          <div class="role__meta">
+            <div class="logo-tile"><img src="assets/logo-hydro-ottawa.png" alt="Hydro Ottawa" loading="lazy" /></div>
+            <div class="role__when">
+            <p class="role__dates">May 2026 – Aug 2026 <span class="role__term">Co-op</span></p>
+            <p class="role__place">Ottawa, ON</p>
             </div>
-            <div>
-              <h3>Co-op Intern, Internal Audit</h3>
-              <ul>
-                <li>Supported internal audit reviews across business processes.</li>
-                <li>Performed control testing and documented results in working papers.</li>
-              </ul>
-            </div>
-          </article>
+          </div>
+          <div class="role__body">
+            <h3>Finance Student, Internal Audit &amp; Risk</h3>
+            <p class="role__org">Hydro Ottawa</p>
+            <ul>
+              <li>Tested the design and operating effectiveness of 10+ control objectives on a payroll audit of employee allowances and benefits, through walkthroughs with process owners and senior auditors.</li>
+              <li>Analyzed allowance and benefit payments from JD Edwards in Excel, flagging discrepancies and control gaps.</li>
+              <li>Documented test procedures, evidence and results in workpapers aligned with IIA Global Internal Audit Standards.</li>
+            </ul>
+          </div>
+        </li>
 
-          <article class="job reveal">
-            <div>
-              <div class="when">Earlier</div>
-              <div class="org">RVezy</div>
+        <li class="role reveal">
+          <div class="role__meta">
+            <div class="logo-tile"><img src="assets/logo-rvezy.png" alt="RVezy" loading="lazy" /></div>
+            <div class="role__when">
+            <p class="role__dates">May 2024 – Sept 2024 <span class="role__term">Co-op</span></p>
+            <p class="role__place">Ottawa, ON</p>
             </div>
-            <div>
-              <h3>Customer Success Expert</h3>
-              <ul>
-                <li>Supported customers on an RV rental marketplace, resolving booking and payment issues.</li>
-                <li>Built communication skills that carry into how I present audit findings today.</li>
-              </ul>
-            </div>
-          </article>
-        </div>
+          </div>
+          <div class="role__body">
+            <h3>Customer Success Expert</h3>
+            <p class="role__org">RVezy</p>
+            <ul>
+              <li>Resolved 200+ owner and renter cases a week by phone, chat and ticket in English and French, with a 93% satisfaction rate.</li>
+              <li>Processed 10 to 30 refunds and reimbursements weekly and resolved payment discrepancies so owner payouts stayed accurate.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Projects -->
+    <section class="section container" id="projects" aria-labelledby="projects-title">
+      <div class="section-head reveal">
+        <p class="eyebrow eyebrow--plain">Projects</p>
+        <h2 id="projects-title">Selected work</h2>
+      </div>
+
+      <div class="projects">
+        <article class="project reveal">
+          <p class="project__tag">Valuation · Sept 2026 – Present</p>
+          <h3>Equity Valuation of Royal Caribbean Cruises</h3>
+          <p>Built a discounted cash flow model from 10-K and 10-Q filings with S&amp;P Capital IQ, tying macroeconomic, industry and ESG risks, including tariffs and an oil price shock, to projected cash flows.</p>
+          <p class="project__meta">Course project, Telfer School of Management</p>
+        </article>
+
+        <article class="project reveal">
+          <p class="project__tag">Risk &amp; Compliance · Nov – Dec 2024</p>
+          <h3>Fintech Case Study on Robinhood</h3>
+          <p>Co-authored a case study on Robinhood's cybersecurity gaps and fraud risk, proposing a machine learning fraud detection system to strengthen risk controls and regulatory compliance.</p>
+          <p class="project__meta">Team project, University of Ottawa</p>
+        </article>
+
+        <article class="project reveal">
+          <p class="project__tag">Award · 2024</p>
+          <h3>1st Place, RVezy Student Pitch Competition</h3>
+          <p>Pitched a new booking feature to RVezy's C-suite and vice-presidents and took first place.</p>
+          <p class="project__meta">RVezy, Ottawa</p>
+        </article>
       </div>
     </section>
 
     <!-- Skills -->
-    <section id="skills">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <h2>Skills and tools</h2>
-          <p>Filter by category to see what I bring to a finance or audit team.</p>
-        </div>
-
-        <div class="filters reveal" role="group" aria-label="Filter skills">
-          <button class="chip on" data-filter="all">All</button>
-          <button class="chip" data-filter="tools">Tools</button>
-          <button class="chip" data-filter="audit">Audit</button>
-          <button class="chip" data-filter="finance">Finance</button>
-        </div>
-
-        <div class="skills">
-          <div class="skill reveal" data-cat="tools"><span class="tag">Tools</span><h3>Excel</h3><p>Reconciliations, financial models and audit workpapers.</p></div>
-          <div class="skill reveal" data-cat="tools"><span class="tag">Tools</span><h3>Power BI</h3><p>Dashboards that turn raw data into clear reporting.</p></div>
-          <div class="skill reveal" data-cat="tools"><span class="tag">Tools</span><h3>SAP</h3><p>Navigating ERP data for testing and analysis.</p></div>
-          <div class="skill reveal" data-cat="tools"><span class="tag">Tools</span><h3>Python and Bloomberg</h3><p>Growing skill set for data work and market research.</p></div>
-          <div class="skill reveal" data-cat="audit"><span class="tag">Audit</span><h3>Control testing</h3><p>Testing design and operating effectiveness of controls.</p></div>
-          <div class="skill reveal" data-cat="audit"><span class="tag">Audit</span><h3>Reconciliation</h3><p>Matching reported spending to statements and budgets.</p></div>
-          <div class="skill reveal" data-cat="audit"><span class="tag">Audit</span><h3>Briefing notes</h3><p>Concise written findings for senior readers.</p></div>
-          <div class="skill reveal" data-cat="finance"><span class="tag">Finance</span><h3>Financial analysis</h3><p>Liquidity, working capital and stability assessments.</p></div>
-          <div class="skill reveal" data-cat="finance"><span class="tag">Finance</span><h3>Valuation</h3><p>Equity research and company valuation coursework.</p></div>
-        </div>
+    <section class="section container" id="skills" aria-labelledby="skills-title">
+      <div class="section-head reveal">
+        <p class="eyebrow eyebrow--plain">Skills</p>
+        <h2 id="skills-title">What I bring to a team</h2>
       </div>
-    </section>
 
-    <!-- Education -->
-    <section id="education">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <h2>Education</h2>
+      <div class="skills">
+        <div class="skill-group reveal">
+          <h3>Audit &amp; Risk</h3>
+          <ul>
+            <li>Control testing and walkthroughs</li>
+            <li>Funding-agreement compliance</li>
+            <li>Financial risk assessment</li>
+            <li>Reconciliation</li>
+            <li>IIA-aligned workpapers</li>
+          </ul>
         </div>
-
-        <div class="edu">
-          <div class="panel reveal">
-            <span class="tag">University of Ottawa</span>
-            <h3>Honours Bachelor of Commerce, Finance Co-op</h3>
-            <p>Telfer School of Management. Expected graduation December 2026. Coursework spans corporate finance, valuation, investments and international business strategy.</p>
-          </div>
-          <div class="panel reveal">
-            <span class="tag">Also worth knowing</span>
-            <ul>
-              <li>Bilingual in English and French</li>
-              <li>Based in Ottawa, Ontario</li>
-              <li>Interested in capital markets and the CFA path</li>
-            </ul>
-          </div>
+        <div class="skill-group reveal">
+          <h3>Finance</h3>
+          <ul>
+            <li>DCF valuation</li>
+            <li>Financial statement analysis</li>
+            <li>Liquidity and working capital</li>
+            <li>Budget variance analysis</li>
+            <li>Bilingual briefing notes</li>
+          </ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Tools</h3>
+          <ul>
+            <li>Excel (pivot tables, VLOOKUP)</li>
+            <li>SAP and JD Edwards</li>
+            <li>Power BI and Power Apps</li>
+            <li>S&amp;P Capital IQ</li>
+            <li>Bloomberg Terminal</li>
+            <li>Microsoft 365 and SharePoint</li>
+          </ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Credentials</h3>
+          <ul>
+            <li>Secret clearance, Government of Canada</li>
+            <li>French SLE, Reading C and Written Expression C</li>
+            <li>Capital IQ Pro 101, S&amp;P Global</li>
+            <li>Bloomberg Market Concepts (in progress)</li>
+          </ul>
         </div>
       </div>
     </section>
 
     <!-- Contact -->
-    <section id="contact">
-      <div class="wrap">
-        <div class="contact reveal">
-          <h2>Let's talk</h2>
-          <p>I'm open to full-time roles in finance, audit and capital markets starting in early 2027. I'd be glad to connect.</p>
-          <div class="btn-row" style="justify-content:center">
-            <a href="https://github.com/HaydenGittHubb" class="btn btn-primary" target="_blank" rel="noopener">View my GitHub</a>
-          </div>
+    <section class="section container" id="contact" aria-labelledby="contact-title">
+      <div class="contact reveal">
+        <p class="eyebrow eyebrow--plain">Contact</p>
+        <h2 id="contact-title">Let's talk</h2>
+        <p>If you're hiring in finance, audit or credit, or just want to compare notes, I'd be glad to hear from you.</p>
+        <div class="btn-row btn-row--center">
+          <a class="btn btn--primary" href="mailto:hayden.woytowicz@gmail.com">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
+            hayden.woytowicz@gmail.com
+          </a>
+          <a class="btn btn--outline" href="https://www.linkedin.com/in/hayden-woytowicz" target="_blank" rel="noopener">
+            LinkedIn <span class="visually-hidden">(opens in a new tab)</span>
+          </a>
+          <a class="btn btn--outline" href="assets/Hayden_Woytowicz_Resume.pdf" download>Download Resume</a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    © <span id="year"></span> Hayden Woytowicz. Built with plain HTML, CSS and JavaScript.
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span data-year>2026</span> Hayden Woytowicz · Ottawa, ON</p>
+      <a class="link-quiet" href="#top">Back to top ↑</a>
+    </div>
   </footer>
 
-  <script>
-    // Footer year
-    document.getElementById("year").textContent = new Date().getFullYear();
-
-    // Mobile menu
-    const menuBtn = document.getElementById("menuBtn");
-    const navLinks = document.getElementById("navLinks");
-    menuBtn.addEventListener("click", () => {
-      const open = navLinks.classList.toggle("open");
-      menuBtn.setAttribute("aria-expanded", open);
-      menuBtn.textContent = open ? "✕" : "☰";
-    });
-    navLinks.querySelectorAll("a").forEach(a =>
-      a.addEventListener("click", () => {
-        navLinks.classList.remove("open");
-        menuBtn.textContent = "☰";
-        menuBtn.setAttribute("aria-expanded", false);
-      })
-    );
-
-    // Dark mode (remembered when storage is available)
-    const themeBtn = document.getElementById("themeBtn");
-    const applyTheme = t => {
-      document.documentElement.setAttribute("data-theme", t);
-      themeBtn.textContent = t === "dark" ? "☀" : "☾";
-    };
-    let saved = null;
-    try { saved = localStorage.getItem("theme"); } catch (e) {}
-    applyTheme(saved || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
-    themeBtn.addEventListener("click", () => {
-      const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
-      applyTheme(next);
-      try { localStorage.setItem("theme", next); } catch (e) {}
-    });
-
-    // Reveal on scroll + counters
-    const countUp = el => {
-      const target = +el.dataset.count;
-      let n = 0;
-      const step = () => {
-        n++;
-        el.textContent = n;
-        if (n < target) setTimeout(step, 250);
-      };
-      step();
-    };
-    const io = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (!entry.isIntersecting) return;
-        entry.target.classList.add("in");
-        const counter = entry.target.querySelector("[data-count]");
-        if (counter) countUp(counter);
-        io.unobserve(entry.target);
-      });
-    }, { threshold: 0.15 });
-    document.querySelectorAll(".reveal").forEach(el => io.observe(el));
-
-    // Active nav link
-    const sections = document.querySelectorAll("section[id]");
-    const navObs = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          navLinks.querySelectorAll("a").forEach(a =>
-            a.classList.toggle("active", a.getAttribute("href") === "#" + entry.target.id)
-          );
-        }
-      });
-    }, { rootMargin: "-45% 0px -50% 0px" });
-    sections.forEach(s => navObs.observe(s));
-
-    // Skill filters
-    document.querySelectorAll(".chip").forEach(chip => {
-      chip.addEventListener("click", () => {
-        document.querySelectorAll(".chip").forEach(c => c.classList.remove("on"));
-        chip.classList.add("on");
-        const f = chip.dataset.filter;
-        document.querySelectorAll(".skill").forEach(s => {
-          s.classList.toggle("hide", f !== "all" && s.dataset.cat !== f);
-        });
-      });
-    });
-  </script>
+  <script src="script.js" defer></script>
 </body>
 </html>
